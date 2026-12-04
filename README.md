@@ -31,7 +31,7 @@ Give it a CSV with one IP per line and your AbuseIPDB API key, press **RUN**, an
 
 ## Getting started
 
-### Option 1: Download the app
+### Option 1: Download the app (Cooming soon)
 
 1. Go to the [**Releases**](../../releases) page and download `AbuseIPChecker.exe`.
 2. Double-click it. There is nothing to install.
